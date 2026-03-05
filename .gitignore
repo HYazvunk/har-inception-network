@@ -1,0 +1,34 @@
+# Data files
+*.npy
+*.pkl
+*.h5
+
+# Dataset
+UCI HAR Dataset/
+
+# Output images
+*.png
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environment
+venv/
+env/
+.env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+.DS_Store
